@@ -1,6 +1,5 @@
 # my-10th-project
 
- Greeting Function – JavaScript
 
 This project demonstrates a basic reusable function in JavaScript that generates personalized greeting messages. It highlights core programming concepts such as function declaration, parameter handling, and dynamic string construction.
 
